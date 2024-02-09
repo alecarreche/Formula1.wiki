@@ -3,6 +3,7 @@ The modern data stack is made up of countless different storage, compute, and or
 *Storage:*
 - Parquet
 - Iceberg
+- PostgreSQL
 
 *Compute:*
 - Spark
